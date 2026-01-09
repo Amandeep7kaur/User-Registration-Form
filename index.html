@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User Account</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="header">
+      <img src="./headerimageTask.png" />
+    </div>
+    <div class="container">
+      <div class="left-block">
+        <div class="heading">
+          <h3>Create User Account</h3>
+        </div>
+      </div>
+      <form action="" id="form">
+        <div class="main_content">
+          <div class="inner-box">
+            <label class="labels" for="userName">Full Name</label>
+            <input
+              class="inputs"
+              id="userName"
+              required
+              maxlength="20"
+              type="text"
+              placeholder="Full Name"
+              onInput="validateName()"
+            />
+
+            <span id="error-name" class="error"></span>
+            <label class="labels" for="telephone">Contact Number</label>
+            <input
+              class="inputs"
+              type="tel"
+              required
+              id="telephone"
+              onInput="validateNumber()"
+              placeholder="(987) 654-3212"
+            />
+            <span id="error-mobile" class="error"></span>
+
+            <label class="labels" for="Birthdate">Birthdate</label>
+            <div class="birthdate">
+              <select id="day" required onchange="validateBirth()">
+                <option value="">Day</option>
+              </select>
+              <select id="month" required onchange="validateBirth()">
+                <option value="">Month</option>
+              </select>
+              <select id="year" required onchange="validateBirth()">
+                <option value="">Year</option>
+              </select>
+            </div>
+            <span id="errorBirthdate"></span>
+
+            <label class="labels" for="email">Email Address</label>
+            <input
+              class="inputs"
+              type="email"
+              required
+              id="email"
+              onchange="validateEmail()"
+              placeholder="xyz@gmail.com"
+            />
+            <span id="error-email" class="error"></span>
+            <label class="labels" for="password">Password</label>
+            <input
+              class="inputs"
+              type="password"
+              required
+              id="password"
+              onchange="validatePass()"
+              placeholder="Create Password"
+            />
+            <span id="error-userPass" class="error"></span>
+            <label class="labels" for="confirmpass">Confirm Password</label>
+            <input
+              class="inputs"
+              id="confirmpass"
+              required
+              type="password"
+              oninput="validateCnfirmPass()"
+              placeholder="Confirm Password"
+            />
+            <span id="error-confirmpass" class="error"></span>
+            <div class="accountSuccess">
+              <div class="successMsg">
+                <img id="imgMsg" src="./tick.png" />
+                <p id="msg">User account successfully created .</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="buttons">
+          <button id="cancel" onclick="clearForm()">Cancel</button>
+          <button id="submit" type="submit">Submit</button>
+        </div>
+      </form>
+    </div>
+
+    <script src="/validation.js"></script>
+  </body>
+</html>

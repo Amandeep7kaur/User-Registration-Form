@@ -1,0 +1,242 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    height: 820px;
+}
+
+.left-block {
+    display: flex;
+    width: 502px;
+    margin-left: 450px;
+
+}
+
+.header {
+    background: #252F3D;
+    height: 56px;
+}
+
+.header img {
+    position: absolute;
+    top: 10px;
+    left: 166px;
+    height: 32px;
+    width: 294px;
+}
+
+.heading {
+    align-items: left;
+}
+
+.accountSuccess {
+    top: 200px;
+    left: 920px;
+    border-radius: 4px;
+    padding: 24px 32px 24px 32px;
+    background-color: #CDFADC;
+    position: absolute;
+    display: none;
+}
+
+.successMsg {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.labels {
+    line-height: 2.2rem;
+    font-family: sans-serif;
+    font-weight: 600;
+    color: #333333;
+    letter-spacing: 0.15px;
+    height: 23px;
+    padding: 0.5rem 0rem;
+}
+
+.heading {
+    text-align: center;
+    padding: 1.5rem 0rem;
+}
+
+.main_content {
+    margin-left: 450px;
+    width: 502px;
+    height: 600px;
+    box-shadow: 0px 4px 30px rgba(0, 0, 0, 0.08);
+    border-radius: 0.5rem;
+}
+
+.inner-box {
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem 2rem;
+}
+
+.inputs {
+    border-radius: 4px;
+    border: 1px solid #a5b6cd;
+    width: 422px;
+    height: 50px;
+    align-self: stretch;
+    padding-left: 0.5rem;
+}
+
+.birthdate {
+    display: flex;
+    justify-content: space-between;
+    height: 50px;
+    width: 100%;
+}
+
+.birthdate select {
+    border: 1px solid #a5b6cd;
+    border-radius: 0.25rem;
+    padding: 1rem;
+    width: 30%;
+}
+
+.buttons {
+    text-align: center;
+    margin: 25px;
+    height: 45px;
+}
+
+.buttons button {
+    border-radius: 6px;
+    padding: 11px 34px;
+    text-align: center;
+    font-weight: 600;
+}
+
+#cancel {
+    color: #127c95;
+    border: 1px solid #127c95;
+    background-color: white;
+}
+
+#submit {
+    background-color: #127c95;
+    color: white;
+    border: 1px solid white;
+}
+
+span {
+    font-size: smaller;
+    color: red;
+}
+
+/* media queries  */
+@media only screen and (max-width: 1200px) {
+
+    .left-block {
+        display: flex;
+        margin: 0vw 5vw;
+        width: 90vw;
+    }
+
+    .heading {
+        align-items: left;
+    }
+
+    .container {
+        height: 820px;
+    }
+
+    form {
+        border-top: 1px solid #D8E0E9;
+    }
+
+    .heading {
+        text-align: center;
+        padding: 1.5rem 0rem;
+    }
+
+    .main_content {
+        margin: 0% 5% 0% 5%;
+        width: 90vw;
+        height: 604px;
+        box-shadow: none;
+    }
+
+    .inner-box {
+        padding-left: 3%;
+    }
+
+    .inputs {
+        width: 83vw;
+        overflow: hidden;
+    }
+
+    .birthdate {
+        width: 83vw;
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        padding: 8px;
+    }
+
+    .birthdate select {
+        border: 1px solid #a5b6cd;
+        border-radius: 4px;
+        padding: 7px 16px 7px 6px;
+        margin-left: -0.4rem;
+        height: 50px;
+    }
+
+    .buttons {
+
+        margin: 25px 0px 0px 0px;
+        height: 110px;
+        background-color: #FFFFFF;
+        box-shadow: 0px 4px 20px 4px rgba(0, 0, 0, 0.15);
+        position: relative;
+        top: 45px;
+
+    }
+
+
+    .buttons button {
+        margin-top: 10px;
+        width: 250px;
+        margin-bottom: 5px;
+        border-radius: 6px;
+    }
+
+    .header {
+        background: #252F3D;
+        height: 49px;
+    }
+
+    .header img {
+        position: absolute;
+        top: 16px;
+        left: 17px;
+        height: 16px;
+        width: 148px;
+    }
+
+    .accountSuccess {
+        height: 40px;
+        top: 0px;
+        left: 0px;
+        border-radius: 4px;
+        padding: 10px;
+        background-color: #CDFADC;
+        position: relative;
+        display: none;
+        width: 95%;
+    }
+
+    .successMsg {
+        display: flex;
+        align-items: center;
+        gap: 3px;
+
+    }
+}
